@@ -1,0 +1,8 @@
+{
+  "name": "AgroSmart - IoT Farming & E-Kishan",
+  "description": "An ultra-advanced Smart Agriculture Monitoring System featuring real-time IoT dashboards, E-Kishan crop knowledge base, and administrative controls for digital farming.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
